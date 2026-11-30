@@ -46,3 +46,5 @@ This project focuses on analyzing employee attrition using Power BI. An interact
 
 ## Project Outcome
 Developed an HR analytics dashboard to help understand workforce attrition trends and support data-driven HR decisions.
+
+![HR Analytics Dashboard](HR-Analytics-Dashboard.png)
